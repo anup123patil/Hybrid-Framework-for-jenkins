@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","23620","TC002_AddNewEmployee","Google Chrome","2026-09-22","passed","2026-09-22","","TC001.spec.ts","",""
+"","16516","TC002_AddNewEmployee","chromium","2026-09-22","passed","2026-09-22","","TC001.spec.ts","",""
+"","23236","TC001_Login_Logout","Google Chrome","2026-09-22","passed","2026-09-22","","TC001.spec.ts","",""
+"","12779","TC001_Login_Logout","chromium","2026-09-22","passed","2026-09-22","","TC001.spec.ts","",""
